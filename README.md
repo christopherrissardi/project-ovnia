@@ -1,21 +1,87 @@
+<div align="center">
 
+# 🤖 Project Ovnia
 
-# 🛸 ProjectOVNIA
+**AI-powered Discord bot built with `discord.py` and `g4f` for conversational prompts and automated server assistance.**
 
-![jQIkv9s](https://github.com/user-attachments/assets/34e197cb-f018-4370-a5aa-105e65c8bf61)
+[![Language: Python](https://img.shields.io/badge/Language-Python%203.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Framework: discord.py](https://img.shields.io/badge/Framework-discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordpy.readthedocs.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
+[Overview](#-overview) • [Features](#-features) • [Commands](#-commands) • [Installation](#-installation) • [License](#-license)
 
-Submódulo de inteligência artificial desenvolvido para ser implementado no [Whois Alien](https://github.com/christopherrissardi/Whois-Alien-Bot) e extraído para testes independentes. Inicialmente, o mecanismo de IA utilizava os motores do [gpt4free](https://github.com/xtekky/gpt4free), mas isso se mostrou inviável, pois o gpt4free dependia de cookies de sessão para funcionar. Toda vez que o histórico do navegador era limpo, o cookie era alterado, interrompendo o uso contínuo.
-
-Testei várias maneiras de integrar o chatbot, mas não encontrei uma solução viável e confiável para esse problema.
-
-Embora o uso dos cookies tornasse a implementação funcional, todos os prompts enviados pelos usuários no servidor eram visíveis para mim, pois o sistema funcionava com meu navegador como "intermediador". Isso levantou sérias questões éticas e de privacidade, já que os dados dos usuários ficariam vinculados à minha conta, o que considero uma invasão de privacidade.
-
-Esse mini-projeto foi feito apenas como um experimento para testar funcionalidades de um repositório de terceiros. Não levei a implementação adiante, pois não concordo com a ideia de centralizar cookies de sessão em uma única pessoa, especialmente em um contexto comunitário.
-
-Se, na época em que eu estava testando, existisse um método alternativo ao uso de cookies, eu provavelmente teria implementado o projeto de forma definitiva. No entanto, confesso que, durante os testes, esse foi o único método que encontrei para fazê-lo funcionar.
+</div>
 
 ---
 
-- Consulte o repositório do gpt4free: https://github.com/xtekky/gpt4free
-- Repositório do Projeto: https://github.com/christopherrissardi/Project-OvnIA
+## 📖 Overview
+
+**Project Ovnia** is a Discord bot designed to bring conversational AI directly into Discord servers using `discord.py` and `g4f` (`gpt4free`) with `nest_asyncio` support. It exposes simple prefix commands (`!!!`) for querying language models and displaying bot information.
+
+---
+
+## ✨ Features
+
+| Feature | Description |
+| :--- | :--- |
+| **🧠 AI Chat Integration** | Connects to `g4f.client.Client` to answer user questions directly in Discord channels |
+| **⚡ Async Event Loop Support** | Uses `nest_asyncio` to run nested async AI client calls smoothly inside `discord.py` |
+| **🍪 Provider Cookie Config** | Supports configurable provider cookies (`set_cookies`) for supported backends |
+| **💬 Custom Prefix (`!!!`)** | Dedicated command prefix to avoid collisions with other server bots |
+
+---
+
+## 📂 Project Structure
+
+```text
+project-ovnia/
+├── main.py      # Bot initialization, cookie setup, and Discord commands
+├── LICENSE      # MIT License
+└── README.md    # Project documentation
+```
+
+---
+
+## 💬 Commands
+
+| Command | Description |
+| :--- | :--- |
+| `!!!projectovnia` | Displays project information and bot overview |
+| `!!!ia` | Shows AI assistant usage instructions |
+| `!!!gpt4 <question>` | Sends a prompt to the GPT-4 provider |
+| `!!!ovnia <question>` | Queries the Ovnia AI assistant |
+
+---
+
+## 🚀 Installation & Usage
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/christopherrissardi/project-ovnia.git
+cd project-ovnia
+```
+
+### 2. Install dependencies
+```bash
+pip install discord.py g4f nest_asyncio
+```
+
+### 3. Configure your bot token
+Set your Discord bot token and any optional provider cookies in `main.py` (or via environment variables) before running.
+
+### 4. Start the bot
+```bash
+python main.py
+```
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+<div align="center">
+
+Made with ☕ by [**Christopher Rissardi**](https://github.com/christopherrissardi)
+
+</div>
